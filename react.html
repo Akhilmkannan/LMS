@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React JS Course Details</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="course-detail.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">LearnHub</a>
+        <nav>
+            <a href="courses.html">Courses</a>
+            <a href="index.html#assignments">Assignments</a>
+            <a href="study-materials.html">Study Materials</a>
+            <a href="teacher.html">Teachers</a>
+        </nav>
+        <a class="header-action back-button" href="javascript:history.back()">Back</a>
+        <a class="header-action logout-button" data-logout href="#">Logout</a>
+        <a class="header-action" href="courses.html">Back</a>
+    </header>
+
+    <main>
+        <section class="course-page-hero">
+            <h1>React JS Course</h1>
+            <p>Build modern component-based web applications with props, state, hooks, routing and forms.</p>
+        </section>
+
+        <section class="course-shell">
+            <div class="course-main">
+                <h2 class="section-heading">Course Videos</h2>
+                <div class="video-grid">
+                    <article class="video-card">
+                        <iframe src="https://www.youtube.com/embed/Ke90Tje7VS0" title="React crash course video" allowfullscreen></iframe>
+                        <h3>React Crash Course</h3>
+                        <p>Start with components, props and state.</p>
+                    </article>
+                    <article class="video-card">
+                        <iframe src="https://www.youtube.com/embed/bMknfKXIFA8" title="React full course video" allowfullscreen></iframe>
+                        <h3>React Full Course</h3>
+                        <p>Build projects with hooks and reusable components.</p>
+                    </article>
+                </div>
+
+                <h2 class="section-heading">Syllabus</h2>
+                <div class="module-list">
+                    <article class="module-card">
+                        <h3>Module 1: React Basics</h3>
+                        <ul>
+                            <li>Components</li>
+                            <li>Props</li>
+                            <li>State</li>
+                        </ul>
+                    </article>
+
+                    <article class="module-card">
+                        <h3>Module 2: Hooks</h3>
+                        <ul>
+                            <li>useState</li>
+                            <li>useEffect</li>
+                            <li>Forms</li>
+                        </ul>
+                    </article>
+
+                    <article class="module-card">
+                        <h3>Module 3: Project</h3>
+                        <ul>
+                            <li>Dashboard UI</li>
+                            <li>Routing</li>
+                            <li>Data rendering</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <aside class="course-side">
+                <h2>Course Info</h2>
+
+                .info-row {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 10px;
+                }
+
+                .info-row strong {
+                    font-weight: bold;
+                }
+
+                .info-row span {
+                    font-weight: normal;
+                }
+
+                <!-- Fees structure -->
+                .fees-box {
+                    border: 1px solid #ccc;
+                    padding: 15px;
+                    margin-bottom: 15px;
+                }
+
+                .fee-item {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 10px;
+                }
+
+                .fee-item strong {
+                    font-weight: bold;
+                }
+
+                .fee-item span {
+                    font-weight: normal;
+                }
+
+                .fees-note {
+                    font-size: 0.9em;
+                    color: #666;
+                }
+
+                <div class="fee-item"><strong>Course Fee</strong><span>$149</span></div>
+                <div class="fee-item"><strong>Installments</strong><span>$55 / month</span></div>
+                <div class="fee-item"><strong>Early Discount</strong><span>10% off for early sign-up</span></div>
+            </div>
+            <p class="fees-note">Secure payments accepted. Contact support for student or group discounts.</p>
+            <a class="btn" href="courses.html">View All Courses</a></aside></section></main>
+    <footer>
+        <h2>Tired of Paying for Modules You Don't Use?</h2>
+        <p>Switch to an LMS that's faster, smarter, and built for impact.</p>
+        <button class="footer-demo-btn">Schedule My Demo</button>
+    </footer>
+    <footer class="bottom">
+        <p>© 2026 LearnHub. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://linkedin.com" title="LinkedIn" target="_blank">in</a>
+            <a href="https://youtube.com" title="YouTube" target="_blank">▶</a>
+            <a href="https://facebook.com" title="Facebook" target="_blank">f</a>
+        </div>
+    </footer>
+<script src="auth.js" data-protected="true"></script></body></html>
+
+
