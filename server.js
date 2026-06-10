@@ -80,9 +80,11 @@ app.use((req, res, next) => {
 
 app.use(express.static(path.join(__dirname, '.')));
 
-const mongoUri = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/lms';
-
-mongoose.connect(mongoUri, {
+const mongoURI = process.env.MONGODB_URI;
+console.log("MONGODB_URI exists:", !!process.env.MONGODB_URI);
+console.log("Mongo URI value:", process.env.MONGODB_URI ? "FOUND" : "MISSING");
+mongoose.connect(mongoURI, {
+  
   useNewUrlParser: true,
   useUnifiedTopology: true,
 }).then(async () => {
