@@ -3,7 +3,7 @@ MONGODB_URI=mongodb+srv://akhilmkannan36538:akhil7907590409@lms.0w2xqlk.mongodb.
 
 # Admin account for the LMS
 ADMIN_EMAIL=admin@lms.edu
-ADMIN_PASSWORD=Admin@123
+ADMIN_PASSWORD=Admin123
 ADMIN_MOBILE=9999999999
 
 # Email settings for Nodemailer
