@@ -80,22 +80,22 @@ app.use((req, res, next) => {
 
 app.use(express.static(path.join(__dirname, '.')));
 
-const mongoURI = process.env.MONGODB_URI;
-console.log("MONGODB_URI exists:", !!process.env.MONGODB_URI);
-console.log("Mongo URI value:", process.env.MONGODB_URI ? "FOUND" : "MISSING");
+const mongoURI = process.env.MONGO_URI;
+console.log("MONGO_URI exists:", !!process.env.MONGO_URI);
+console.log("Mongo URI value:", process.env.MONGO_URI ? "FOUND" : "MISSING");
 mongoose.connect(mongoURI, {
   
   useNewUrlParser: true,
   useUnifiedTopology: true,
 }).then(async () => {
-  console.log('Connected to MongoDB');
+  console.log('Connected to Mongo');
   await ensureAdminUser();
   const port = parseInt(process.env.PORT, 10) || 5000;
   app.listen(port, () => {
     console.log(`LMS backend running at http://localhost:${port}`);
   });
 }).catch((error) => {
-  console.error('MongoDB connection error:', error);
+  console.error('Mongo connection error:', error);
 });
 
 const userSchema = new mongoose.Schema({
